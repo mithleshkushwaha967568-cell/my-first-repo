@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Monthly Bills</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="logo">🍽 IET Smart Mess</div>
+    <div class="nav-links">
+      <button onclick="goDashboard()">🏠 Dashboard</button>
+      <button onclick="logout()">🚪 Logout</button>
+    </div>
+  </nav>
+
+  <div class="content">
+    <h2>Monthly Bills</h2>
+    <div class="bills">
+      <div class="bill-card" onclick="viewBill('January')">January 2025</div>
+      <div class="bill-card" onclick="viewBill('February')">February 2025</div>
+            <div class="bill-card" onclick="viewBill('March')">March 2025</div>
+      <div class="bill-card" onclick="viewBill('April')">April 2025</div>
+<div class="bill-card" onclick="viewBill('May')">May 2025</div>
+      <div class="bill-card" onclick="viewBill('June')">June 2025</div>
+            <div class="bill-card" onclick="viewBill('July')">July 2025</div>
+      <div class="bill-card" onclick="viewBill('August')">August 2025</div>
+       <a href="SEPTEMBERbill.pdf"><div class="bill-card" onclick="viewBill('September')">September 2025</div></a>
+      <div class="bill-card" onclick="viewBill('October')">October 2025</div>
+            <div class="bill-card" onclick="viewBill(' November')">November 2025</div>
+      <div class="bill-card" onclick="viewBill('December')">December 2025</div>
+
+
+
+    </div>
+    <div id="bill-images" class="image-gallery"></div>
+    <button class="back" onclick="goDashboard()">⬅ Back</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
